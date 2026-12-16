@@ -692,13 +692,13 @@ Scenes by Efisio with credit to Cahalan, Mach7, PMHD Team
 - Dark Meta Knight by SJS, tyleto, KingJigglypuff with credit to PMDT
 - Galacta Meta Knight by SJS
 - Beta Galacta Meta Knight by Efisio with credit to SJS
-- Samurai Meta Knight by Art+, Dapperman, SJS, tyleto
 - Morpho Knight by Art+, SJS, tryptech, KingJigglypuff with credit to PMDT
 - Morpho Knight EX by Art+, SJS, tryptech, KingJigglypuff, Efisio with credit to PMDT
 - Blue Morpho Knight by Art+, SJS, tryptech, KingJigglypuff, Efisio with credit to PMDT
 - Green Morpho Knight by Efisio, LnktheWolf with credit to PMDT, Art+, SJS, tryptech, KingJigglypuff
 - Swallowtall Morpho Knight by Art+, SJS, tryptech, KingJigglypuff, Kirbeast with credit to PMDT
 - White Morpho Knight by Efisio, jetfantastic with credit to PMDT, Art+, SJS, tryptech, KingJigglypuff
+- Samurai Meta Knight by Xaturati0n, Art+, Dapperman, SJS, tyleto
 
 
 IKE
@@ -743,6 +743,28 @@ Scenes by Efisio with credit to Cahalan, Mach7, PMHD Team, Holy War Marth pose b
 - Blue Holy War Marth by PMDT, Snoe
 - Yellow Holy War Marth by Nanobuds, Ale64
 - Purple Holy War Marth by Nanobuds, Efisio
+
+
+OLIMAR
+Scenes by Efisio with credit to Cahalan, Mach7
+- Default Olimar from Brawl
+- White Olimar from Brawl
+- Red Olimar from Brawl
+- Black Olimar by PMDT
+- Green Olimar from Brawl
+- Blue Olimar by PMDT
+- Yellow Olimar by PMDT
+- Purple Olimar by PMDT
+- Gray Olimar by Efisio
+- Brown Olimar by Efisio
+- Pink Olimar by Efisio
+- Creeping Chrysanthemum Olimar by Carter
+- Deep Space Olimar by ART+, tyleto, Layell
+- Black Deep Space Olimar by ART+, tyleto, Layell
+- Red Deep Space Olimar by ART+, tyleto, Layell, Efisio
+- Yellow Deep Space Olimar by Efisio with credit to ART+, tyleto, Layell
+- Green Deep Space Olimar by ART+, tyleto, Layell
+- Blue Deep Space Olimar by ART+, tyleto, Layell, Efisio
 
 
 MR. GAME & WATCH
