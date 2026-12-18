@@ -1,0 +1,8 @@
+Skin: 5C6CA5
+Cheek: 5E3E9E
+Eye Base: 000000
+Iris: 163283
+Eye Highlight: D8D9D8
+Shoe: 4D367A
+Falco "Feather": A7393C
+Snake Beard: 4A2E19
