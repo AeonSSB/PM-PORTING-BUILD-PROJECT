@@ -659,24 +659,25 @@ Scenes by Efisio with credit to Cahalan, Mach7, PMHD Team
 
 
 KIRBY
+Scenes by Efisio with credit to Cahalan, Mach7
 - Default Kirby from Brawl
 - Yellow Kirby from Brawl
 - Blue Kirby from Brawl
 - Red Kirby from Brawl
 - Green Kirby from Brawl
 - White Kirby from Brawl
-- Black Kirby by PMDT
-- Purple Kirby by PMDT
-- Fighter Kirby by MetalLegacy with credit to Nanobuds, SJS, PMDT, Reserved, Snoe
-- Yellow Fighter Kirby by Ale64 with credit to Nanobuds, SJS, PMDT, Reserved, Snoe, Efisio
-- Sapphire Fighter Kirby by Ale64 with credit to Nanobuds, SJS, PMDT, Reserved, Snoe, Efisio
-- Red Fighter Kirby by Ale64 with credit to Nanobuds, SJS, PMDT, Reserved, Snoe, Efisio
-- Green Fighter Kirby by Ale64 with credit to Nanobuds, SJS, PMDT, Reserved, Snoe, Efisio
-- Cowboy Kirby by SJS, Xenthos, Art+
-- Ivory Cowboy Kirby by SJS, Xenthos, Art+
-- Lavender Cowboy Kirby by SJS, Xenthos, Art+
-- Snow Cowboy Kirby by SJS, Xenthos, Art+
-- Emerald Cowboy Kirby by SJS, Xenthos, Art+
+- Carbon Kirby by PMDT
+- Lavender Kirby by PMDT
+- Emerald Kirby by MetalLegacy, Yohan1044
+- Orange Kirby by Cahalan
+- Chocolate Kirby by MetalLegacy
+- Cherry Kirby by MetalLegacy, Yohan1044
+- Snow Kirby by MetalLegacy
+- Sapphire Kirby by Efisio
+- Grape Kirby by Efisio
+- Ivory Kirby by Cahalan
+- Citrus Kirby by Efisio
+- Classic Kirby by SJS, Xenthos, Art+, Moe
 
 
 META KNIGHT
