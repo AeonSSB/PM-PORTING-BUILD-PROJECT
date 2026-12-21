@@ -65,7 +65,3 @@ Brown:
 Magenta:
 #af387b
 #630a3d
-
-Pastel Blue:
-#92acff
-#4d7dcd
