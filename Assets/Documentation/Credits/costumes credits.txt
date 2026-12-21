@@ -230,14 +230,14 @@ Scenes by Efisio with credit to Cahalan, Mach7, PMHD Team
 - Black Captain Falcon by SJS
 - N64 Captain Falcon by Purpa with credit to Dapperman, Shy, PMDT, Snoe
 - Retro Captain Falcon by Art+, tryptech, SJS, tyleto
-- Black Retro Captain Falcon by Ale64, Efisio with credit to Art+, tryptech, SJS, tyleto
-- Red Retro Captain Falcon by Ale64, Efisio with credit to Art+, tryptech, SJS, tyleto
-- Green Retro Captain Falcon by Ale64, Efisio, Moe with credit to Art+, tryptech, SJS, tyleto
-- Blue Retro Captain Falcon by Ale64, Efisio, Moe with credit to Art+, tryptech, SJS, tyleto, Cherryello
-- White Retro Captain Falcon by Ale64, Efisio, Moe with credit to Art+, tryptech, SJS, tyleto
-- Yellow Retro Captain Falcon by Ale64, Moe with credit to Art+, tryptech, SJS, tyleto
+- Black Retro Captain Falcon by Xaturati0n with credit to Art+, tryptech, SJS, tyleto
+- Red Retro Captain Falcon by Ale64, Efisio with credit to Art+, tryptech, SJS, tyleto, Xaturati0n
+- Green Retro Captain Falcon by Xaturati0n with credit to Art+, tryptech, SJS, tyleto
+- Blue Retro Captain Falcon by Ale64, Efisio, Moe with credit to Art+, tryptech, SJS, tyleto, Cherryello, Xaturati0n
+- White Retro Captain Falcon by Xaturati0n with credit to Art+, tryptech, SJS, tyleto
+- Yellow Retro Captain Falcon by Xaturati0n with credit to Art+, tryptech, SJS, tyleto
 - Brown Retro Captain Falcon by Ale64, Efisio with credit to Art+, tryptech, SJS, tyleto
-- Purple Retro Captain Falcon by Ale64, Layell with credit to Art+, tryptech, SJS, tyleto
+- Purple Retro Captain Falcon by Xaturati0n with credit to Art+, tryptech, SJS, tyleto
 
 
 WOLF
